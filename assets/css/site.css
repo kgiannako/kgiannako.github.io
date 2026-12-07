@@ -496,6 +496,19 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0; text-wrap: balance; }
 .prose th { border-bottom: 2px solid var(--rule); font-weight: 600; white-space: nowrap; }
 .prose td { border-bottom: 1px solid var(--rule); }
 
+/* A short table of results: full width, figures in even columns, the last one the main result */
+.prose .table-results { display: table; table-layout: fixed; width: 100%; margin: 1.6em 0 2em; font-size: 1rem; }
+.prose .table-results th, .prose .table-results td { min-width: 0; padding: 0.7em 0.9em; }
+.prose .table-results th { white-space: normal; vertical-align: bottom; font-size: 0.92rem; }
+.prose .table-results :is(th, td):first-child { width: 44%; padding-left: 0; }
+.prose .table-results :is(th, td):not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.prose .table-results :is(th, td):last-child { background: var(--accent-soft); }
+.prose .table-results td:last-child { font-weight: 600; }
+@media (max-width: 40rem) {
+  .prose .table-results { font-size: 0.95rem; }
+  .prose .table-results th, .prose .table-results td { padding: 0.6em; }
+}
+
 /* Code */
 .prose code {
   padding: 0.12em 0.35em;
