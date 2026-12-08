@@ -5,7 +5,7 @@ description: "Estimates what a Supramax or Ultramax bulk carrier is worth in any
 group: "Quantitative finance"
 featured: 3
 image: /assets/images/hullmarq/web-page.png
-image_alt: "The Hullmarq web page: a form describing a 58,000 dwt ship built in Japan in 2012, its estimated value with a range, and a chart of its value by week since 2017."
+image_alt: "The Hullmarq web page: a form describing a 58,000 dwt bulk carrier built by Oshima in Japan in 2012, its estimated value with a range, and a chart of its value by week since 2017."
 image_caption: "The web page: a ship's details, its estimated value and range, and its value by week."
 image_position: "100% 0%"
 toc: true
@@ -108,7 +108,11 @@ The model was tested as it would have been used. At the end of each month from D
 
 ## Web page and API
 
-The web page takes a ship's size, build year and country of build. The yard, scrubber and survey date are optional. It gives a value for the latest week or any week since 2017, and answers three further questions:
+The web page needs a bulk carrier's size and build year, and gives a value for the latest week or any week since 2017. Ships under 60,000 dwt are valued as Supramaxes and the rest as Ultramaxes. The country of build, yard, scrubber and survey date can be added if they are known.
+
+The country of build makes a large difference. Without it, the value is an average across countries and the range is wider. On the test sales, the median error was 9.1% without the country and 5.6% with it. The page warns when the country is missing and shows what the ship would be worth for each one. Knowing the yard as well brings the error down only slightly, to 5.5%.
+
+The page also answers three further questions:
 
 - **How has the value changed?** A chart shows the ship's value each week since 2017. It can use all the data to date, or only what had been published at the time, which shows what the estimate would have been then.
 - **What is a difference worth?** The ship can be compared with the same ship with some details changed, such as a scrubber, a different yard or a survey just passed.
