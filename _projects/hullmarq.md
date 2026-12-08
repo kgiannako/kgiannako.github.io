@@ -19,6 +19,8 @@ Hullmarq estimates the market value of Supramax and Ultramax bulk carriers, whic
 
 My [Probabilistic Vessel Valuation Engine](/projects/vessel-valuation-engine/) values a ship from the income it might earn in future. Hullmarq values it from what similar ships have sold for.
 
+**[→ Live app](https://hullmarq-o6cgpexniq-ew.a.run.app)** &nbsp;·&nbsp; **[→ API documentation](https://hullmarq-o6cgpexniq-ew.a.run.app/docs)**
+
 ---
 
 ## Data
@@ -112,7 +114,7 @@ The web page takes a ship's size, build year and country of build. The yard, scr
 - **What is a difference worth?** The ship can be compared with the same ship with some details changed, such as a scrubber, a different yard or a survey just passed.
 - **How does it lose value with age?** A second chart shows what the same ship would be worth in the same week if it were newer or older.
 
-The API gives the same results to other programs, for example to value a list of ships. Neither shows ship names or individual sales. They are not online yet.
+The API gives the same results to other programs, for example to value a list of ships. Neither shows ship names or individual sales.
 
 ---
 
